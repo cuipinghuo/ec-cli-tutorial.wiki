@@ -12,3 +12,4 @@ This is Experimental AI generated documentation for Conforma by [The-Pocket/Tuto
 ```
 
 * [first edition using LLM gemini-2.5-pro model](https://github.com/cuipinghuo/ec-cli-tutorial/wiki/index)
+* [second edition using LLM gemini-2.5-pro model](https://github.com/cuipinghuo/ec-cli-tutorial/wiki/v2_index)
